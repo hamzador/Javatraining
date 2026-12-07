@@ -2,6 +2,13 @@
 import java.io.*;
 import java.util.*;
 
+/**
+ * Brouillon HackerRank : on compte les paires egales.
+ * Ca marche, mais un return false au premier mismatch est plus clair.
+ *
+ * Solution OPTIMALE (two pointers, phrase, palindrome numerique) :
+ *   problems/strings/ValidPalindrome.java
+ */
 public class palindrome  {
 
     public static void main(String[] args) {

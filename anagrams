@@ -1,10 +1,20 @@
 import java.util.Arrays;
 import java.util.Scanner;
 
+/**
+ * Brouillon HackerRank. Deux approches ici : O(n^2) par suppression,
+ * et tri O(n log n).
+ *
+ * Solution OPTIMALE (frequences O(n)) + pieges d'entretien :
+ *   problems/strings/ValidAnagram.java
+ * Groupement d'anagrammes :
+ *   problems/strings/GroupAnagrams.java
+ */
 public class anagrams {
 
 	
 	//without using Array function in hackerRank
+	// O(n^2) a cause des substring a chaque match : a ne pas proposer en entretien.
 	public static boolean checkAnagram(String s1, String s2)
 	{
 		// Remove all the white space and convert to lower case

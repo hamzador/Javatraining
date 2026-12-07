@@ -1,19 +1,34 @@
+import java.util.Scanner;
+
+/**
+ * HackerRank — Java Static Initializer Block.
+ * Version completee. Explications longues :
+ * problems/java/StaticInitializerBlock.java
+ *
+ * B et H sont static : ils doivent etre lus AU CHARGEMENT de la classe,
+ * avant main, d'ou le bloc static { ... }.
+ * "Positive" = strictement > 0 (0 est refuse).
+ */
 public class Solution {
 
-	
-		static int B,H;
-		static boolean flag=true;
-		// code here not yet solved
+	static int B, H;
+	static boolean flag = true;
 
-		public static void main(String[] args){
-				if(flag){
-					int area=B*H;
-					System.out.print(area);
-				}
-				else {
-					System.out.println("java.lang.Exception: Breadth and height must be positive");
-				}
-				
-			}//end of main
+	static {
+		Scanner sc = new Scanner(System.in);
+		B = sc.nextInt();
+		H = sc.nextInt();
+		sc.close();
+		if (B <= 0 || H <= 0) {
+			flag = false;
+			System.out.println("java.lang.Exception: Breadth and height must be positive");
+		}
+	}
 
-		}//end of clas
+	public static void main(String[] args) {
+		if (flag) {
+			int area = B * H;
+			System.out.print(area);
+		}
+	}
+}
