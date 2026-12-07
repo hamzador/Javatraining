@@ -94,6 +94,77 @@ Chaque fichier : enonce, complexite, pieges d'entretien, code commente, `main` d
 | [FizzBuzz.java](problems/java/FizzBuzz.java) | Fizz puis Buzz, pas %3 d'abord seul |
 | [StaticInitializerBlock.java](problems/java/StaticInitializerBlock.java) | bloc static + B,H > 0 |
 
+### HackerRank — Interview Preparation Kit + Java
+
+Les epreuves les plus tombees en coding game / screening (HackerRank). Un fichier = un probleme, `main` de demo sans Scanner.
+
+| Fichier | Idee cle |
+|---|---|
+| [Warmup.java](problems/hackerrank/Warmup.java) | diagonal, plusMinus, miniMax (long), 12AM=00 |
+| [SockMerchant.java](problems/hackerrank/SockMerchant.java) | HashMap count/2 |
+| [CountingValleys.java](problems/hackerrank/CountingValleys.java) | altitude, U qui ramene a 0 |
+| [JumpingOnClouds.java](problems/hackerrank/JumpingOnClouds.java) | greedy +2 si possible |
+| [RepeatedString.java](problems/hackerrank/RepeatedString.java) | n/len * a + reste (**n en long**) |
+| [HourglassSum.java](problems/hackerrank/HourglassSum.java) | 16 sabliers, max init MIN_VALUE |
+| [LeftRotation.java](problems/hackerrank/LeftRotation.java) | reverse 3 fois, O(1) espace |
+| [NewYearChaos.java](problems/hackerrank/NewYearChaos.java) | bribes, scan 2 voisins |
+| [MinimumSwaps2.java](problems/hackerrank/MinimumSwaps2.java) | cycles d'une permutation |
+| [ArrayManipulation.java](problems/hackerrank/ArrayManipulation.java) | **difference array** + prefixe |
+| [SparseArrays.java](problems/hackerrank/SparseArrays.java) | HashMap equals exact |
+| [RansomNote.java](problems/hackerrank/RansomNote.java) | comptes, **case-sensitive** |
+| [TwoStrings.java](problems/hackerrank/TwoStrings.java) | 1 lettre commune suffit |
+| [SherlockAndAnagrams.java](problems/hackerrank/SherlockAndAnagrams.java) | signatures O(n^2), C(c,2) |
+| [CountTriplets.java](problems/hackerrank/CountTriplets.java) | 2 maps left/right, long |
+| [FrequencyQueries.java](problems/hackerrank/FrequencyQueries.java) | valueToFreq + freqToCount |
+| [MakingAnagrams.java](problems/hackerrank/MakingAnagrams.java) | sum \|freqA-freqB\| |
+| [AlternatingCharacters.java](problems/hackerrank/AlternatingCharacters.java) | consecutifs identiques |
+| [SherlockValidString.java](problems/hackerrank/SherlockValidString.java) | 1 ou 2 frequences |
+| [CommonChild.java](problems/hackerrank/CommonChild.java) | LCS, 2 lignes |
+| [SuperReducedString.java](problems/hackerrank/SuperReducedString.java) | stack paires |
+| [CamelCase.java](problems/hackerrank/CamelCase.java) | 1 + majuscules |
+| [Pangrams.java](problems/hackerrank/Pangrams.java) | 26 lettres |
+| [LargestRectangle.java](problems/hackerrank/LargestRectangle.java) | stack histogramme |
+| [IceCreamParlor.java](problems/hackerrank/IceCreamParlor.java) | Two Sum 1-based |
+| [Pairs.java](problems/hackerrank/Pairs.java) | set + x+k |
+| [FraudulentActivityNotifications.java](problems/hackerrank/FraudulentActivityNotifications.java) | counting sort fenetre 0..200 |
+| [Candies.java](problems/hackerrank/Candies.java) | 2 passes, max(left,right) |
+| [Abbreviation.java](problems/hackerrank/Abbreviation.java) | DP, majuscule non supprimable |
+| [MaxArraySum.java](problems/hackerrank/MaxArraySum.java) | House Robber + vide=0 |
+| [RoadsAndLibraries.java](problems/hackerrank/RoadsAndLibraries.java) | composantes, min(s*lib, 1 lib + routes) |
+| [JourneyToTheMoon.java](problems/hackerrank/JourneyToTheMoon.java) | paires entre composantes |
+| [ConnectedCellInGrid.java](problems/hackerrank/ConnectedCellInGrid.java) | DFS **8**-connectivity |
+| [RecursiveDigitSum.java](problems/hackerrank/RecursiveDigitSum.java) | digital root, pas n*k en string |
+| [PowerSum.java](problems/hackerrank/PowerSum.java) | backtracking puissances distinctes |
+| [ContactsTrie.java](problems/hackerrank/ContactsTrie.java) | trie + compteur prefixe |
+| [FindMergePoint.java](problems/hackerrank/FindMergePoint.java) | pointeurs croises |
+| [Java1DArrayGame.java](problems/hackerrank/Java1DArrayGame.java) | DFS + visited, leap |
+| [JavaDequeue.java](problems/hackerrank/JavaDequeue.java) | sliding window distincts |
+| [JavaPriorityQueue.java](problems/hackerrank/JavaPriorityQueue.java) | CGPA desc, nom, id |
+| [JavaComparator.java](problems/hackerrank/JavaComparator.java) | score desc puis nom |
+| [JavaStringTokens.java](problems/hackerrank/JavaStringTokens.java) | split `[^A-Za-z]+`, token vide |
+| [DuplicateWords.java](problems/hackerrank/DuplicateWords.java) | regex `\\b(\\w+)(?:\\W+\\1\\b)+` |
+| [TagContentExtractor.java](problems/hackerrank/TagContentExtractor.java) | `<(.+)>([^<]+)</\\1>` |
+| [ExtraLongFactorials.java](problems/hackerrank/ExtraLongFactorials.java) | BigInteger, 21! overflow long |
+| [ClimbingTheLeaderboard.java](problems/hackerrank/ClimbingTheLeaderboard.java) | uniques + two pointers |
+| [NonDivisibleSubset.java](problems/hackerrank/NonDivisibleSubset.java) | restes r vs k-r |
+| [BiggerIsGreater.java](problems/hackerrank/BiggerIsGreater.java) | next_permutation |
+| [Encryption.java](problems/hackerrank/Encryption.java) | grille sqrt, lecture colonnes |
+| [SherlockAndArray.java](problems/hackerrank/SherlockAndArray.java) | left == total-left-a[i] |
+| [GreedyFlorist.java](problems/hackerrank/GreedyFlorist.java) | prix DESC, multi = 1+i/k |
+| [MaxMin.java](problems/hackerrank/MaxMin.java) | tri + fenetre k |
+| [Primality.java](problems/hackerrank/Primality.java) | 6k±1, 1 pas premier |
+| [FormingMagicSquare.java](problems/hackerrank/FormingMagicSquare.java) | 8 carres magiques 3x3 |
+
+### CodinGame (selection / tutoriel)
+
+| Fichier | Idee cle |
+|---|---|
+| [Temperatures.java](problems/codingame/Temperatures.java) | plus proche de 0, tie-break **positif** |
+| [HorseRacingDuals.java](problems/codingame/HorseRacingDuals.java) | tri, min ecart voisins |
+| [ChuckNorrisUnary.java](problems/codingame/ChuckNorrisUnary.java) | 7 bits ASCII, plages 0/00 |
+| [ShadowsOfTheKnight.java](problems/codingame/ShadowsOfTheKnight.java) | binary search 2D, bornes exclusives |
+| [MimeType.java](problems/codingame/MimeType.java) | dernier `.`, casse, `file.` = UNKNOWN |
+
 ## Compiler / lancer un exercice
 
 Les classes n'ont pas de `package` : compiler **dans le dossier du fichier** (et le dossier des dependances `ListNode` / `TreeNode` si besoin).
@@ -107,6 +178,12 @@ javac problems/linkedlist/*.java && java -cp problems/linkedlist ReverseLinkedLi
 
 # arbres
 javac problems/trees/*.java && java -cp problems/trees InvertBinaryTree
+```
+
+Tout compiler :
+
+```bash
+./compile-all.sh
 ```
 
 Java 17+ recommande (`Map.of`, `List.of`, records cites dans la session Q&A).
